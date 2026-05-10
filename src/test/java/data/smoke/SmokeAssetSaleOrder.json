@@ -1,0 +1,19 @@
+[
+	{
+	    
+	     "stateCode": "TG",
+	     "locationID": "INTGHYDNS010",
+	     "segment": "Retail",
+	  "postingDate": "2026-04-10",
+	     "refNoInput": "123-456-789",	 
+	  "assetType": "Tangible",
+	     "accountType": "Partner",
+	     "partnerID": "164",
+	     "postingProfile": "1421001 - Tr_Payable",
+	     "filePath": "/home/developer/Pictures/Screenshots/AppLaunchLogo.sikuli/AppLaunchLogo.png",
+	     "assetID": "DPOSMTR2605127",
+	     "otherCharges": "1",
+	     "invoiceDiscount": "",
+	     "invoiceOtherCharges": "1"
+	   }
+]

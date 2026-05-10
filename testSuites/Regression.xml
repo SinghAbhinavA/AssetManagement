@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- parallel=false: sequential execution (stable). See README to enable parallel tests. -->
+<suite name="Regression Suite" parallel="false">
+  <listeners>
+    <listener class-name="testcomponent.Listeners"/>
+  </listeners>
+
+  <test name="AssetCreationWithMultipleData">
+    <classes>
+      <class name="tests.TangibleAssetCreation"/>
+    </classes>
+  </test>
+
+  <test name="BulkAssetCreationWithMultipleData">
+    <classes>
+      <class name="tests.TangibleBulkAssetCreation"/>
+    </classes>
+  </test>
+
+  <test name="TangibleAssetCostUpdate">
+    <classes>
+      <class name="tests.TangibleAssetCostUpdate"/>
+    </classes>
+  </test>
+
+  <test name="AssetImprovement">
+    <classes>
+      <class name="tests.TangibleAssetImprovement"/>
+    </classes>
+  </test>
+
+  <test name="AssetWriteOffWithMultipleData">
+    <classes>
+      <class name="tests.AssetWriteOff"/>
+    </classes>
+  </test>
+
+  <test name="AssetSaleOrderCreationWithMultipleData">
+    <classes>
+      <class name="tests.AssetSaleOrder"/>
+    </classes>
+  </test>
+
+</suite>

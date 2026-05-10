@@ -1,0 +1,15 @@
+[
+	{
+	    "valid": "true",
+	    "description": "Valid - Cost update with valid asset and service",
+	    "assetCode": "PMEEUPS260512",
+	    "postingDate": "2026-04-01",
+		"iacProductID": "100S0001",
+		"iacBatchName": "ABHI",
+		"iacConsumeQty": "1",
+		
+	    "serviceId": "ACIN003S",
+	    "serviceBatchId": "OTG",
+	    "serviceQty": "1"
+	  }
+]

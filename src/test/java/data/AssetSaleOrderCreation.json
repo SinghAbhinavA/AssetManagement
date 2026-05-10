@@ -1,0 +1,54 @@
+[
+  
+    {
+     
+      "stateCode": "TG",
+      "locationID": "INTGHYDNS010",
+      "segment": "Retail",
+	  "postingDate": "2026-05-01",
+      "refNoInput": "123-456-789",	 
+	  "assetType": "Tangible",
+      "accountType": "Partner",
+      "partnerID": "164",
+      "postingProfile": "1421001 - Tr_Payable",
+      "filePath": "/home/developer/Pictures/Screenshots/AppLaunchLogo.sikuli/AppLaunchLogo.png",
+      "assetID": "PMEEUPS260512",
+      "otherCharges": "10",
+      "invoiceDiscount": "",
+      "invoiceOtherCharges": "10"
+    },
+    {
+		
+		    "stateCode": "TG",
+		    "locationID": "INAPHYD00384",
+		    "segment": "Retail",
+			"postingDate": "2026-05-01",
+		    "refNoInput": "123-456-789",					    
+			"assetType": "Tangible",
+		    "accountType": "Partner",
+		    "partnerID": "164",
+		    "postingProfile": "1421001 - Tr_Payable",
+		    "filePath": "/home/developer/Pictures/Screenshots/AppLaunchLogo.sikuli/AppLaunchLogo.png",
+		    "assetID": "FUSFMSP",
+		    "otherCharges": "10",
+		    "invoiceDiscount": "",
+		    "invoiceOtherCharges": "10"
+    },
+    {
+		
+		    "stateCode": "TG",
+		    "locationID": "INTGHYDNS010",
+		    "segment": "Retail",
+			"postingDate": "2026-05-01",
+		    "refNoInput": "123-456-789",		   
+			"assetType": "Leasehold",
+		    "accountType": "Partner",
+			"partnerID": "164",
+		    "postingProfile": "1421001 - Tr_Payable",
+		    "filePath": "/home/developer/Pictures/Screenshots/AppLaunchLogo.sikuli/AppLaunchLogo.png",
+		    "assetID": "BUO",
+		    "otherCharges": "10",
+		    "invoiceDiscount": "10",
+		    "invoiceOtherCharges": ""
+    }
+  ]

@@ -1,0 +1,15 @@
+[
+  {
+    "valid": "true",
+    "description": "Valid - Cost update with valid asset and service",
+    "assetCode": "DPOSMTR27000004",
+    "postingDate": "2026-04-10",
+	"iacProductID": "IACM0001",
+	"iacBatchName": "ABHI",
+	"iacConsumeQty": "1",
+	
+    "serviceId": "ACIN003S",
+    "serviceBatchId": "OTG",
+    "serviceQty": "1"
+  }
+]

@@ -1,0 +1,86 @@
+# Build
+target/
+
+# Test / reports (generated)
+test-output/
+reports/runs/
+reports/*.png
+reports/ExtentLatestRun.txt
+
+# Local overrides (secrets) — optional
+src/main/java/resources/GlobalData.local.properties
+
+# JVM crashes
+hs_err_pid*.log
+replay_pid*.log
+
+# IDE (IntelliJ)
+.idea/
+*.iml
+
+# OS
+.DS_Store
+# =========================
+# Maven
+# =========================
+target/
+
+# =========================
+# Eclipse
+# =========================
+.project
+.classpath
+.settings/
+.metadata/
+
+# =========================
+# IntelliJ
+# =========================
+.idea/
+*.iml
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Build / Binary
+# =========================
+bin/
+*.class
+
+# =========================
+# Test Output
+# =========================
+test-output/
+reports/
+
+# =========================
+# Logs
+# =========================
+*.log
+hs_err_pid*
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.swp
+
+# =========================
+# Selenium / Driver cache
+# =========================
+drivers/
+downloads/
+
+# =========================
+# Environment files
+# =========================
+.env

@@ -1,0 +1,33 @@
+[
+    {
+        "locationID": "INTGHYDNS010",
+        "segment": "Retail",
+		"postingDate": "2026-04-15",
+		"assetType": "Tangible",
+		"filePath": "/home/developer/Pictures/Screenshots/AppLaunchLogo.sikuli/AppLaunchLogo.png",
+        "assetID": "DPOSMTR260512",
+        "scrapItem": "ACRY0021",
+        "scrapValue": "1"
+       
+    },
+    {
+		"locationID": "INTGHYDNS010",
+		      "segment": "Retail",
+			  "postingDate": "2026-04-02",
+			  "assetType": "Leasehold",	
+			  "filePath": "/home/developer/Pictures/Screenshots/AppLaunchLogo.sikuli/AppLaunchLogo.png",	     
+		      "assetID": "BUO",
+		      "scrapItem": "ACRY0021",
+		      "scrapValue": "1"
+    },
+    {
+		"locationID": "INAPHYD00384",
+		      "segment": "Retail",
+			  "postingDate": "2026-04-02",
+			  "assetType": "Tangible",	
+			  "filePath": "/home/developer/Pictures/Screenshots/AppLaunchLogo.sikuli/AppLaunchLogo.png",
+		      "assetID": "PMO",
+		      "scrapItem": "ACRY0021",
+		      "scrapValue": "1"
+    }
+]

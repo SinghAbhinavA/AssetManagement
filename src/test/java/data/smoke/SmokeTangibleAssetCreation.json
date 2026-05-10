@@ -1,0 +1,19 @@
+[
+	{
+	    "valid": "true",
+	    "description": "Valid - Wholesale segment",
+	    "locationID": "INTGHYDNS010",
+	    "empID": "MED0111165",
+	    "iaProductID": "12V10002",
+	    "barcode": "260",
+	    "readyToUseDate": "2026-04-01",
+	    "postingDate": "2026-04-01",
+	    "segment": "Wholesale",
+	    "iacProductID": "100S0001",
+	    "iacBatchName": "ABHI",
+	    "iacConsumeQty": "1",
+	    "serviceID": "ACIN003S",
+	    "orderNumber": "OTG",
+	    "serviceQty": "1"
+	  }
+]

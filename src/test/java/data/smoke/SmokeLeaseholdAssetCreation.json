@@ -1,0 +1,14 @@
+[
+  {
+    "locationID": "INTGHYDNS010",
+    "segment": "Retail",
+    "l1AssetClass": "ASSET_10005 – BU - Buildings",
+    "l2AssetClass": "ASSET_20011 - OB - OTHER THAN FACTORY",
+    "l3AssetClass": "ASSET_30128 - ORC - Other Than Rcc",
+    "assetDesc": "Smoke leasehold",
+    "propertySft": "10",
+    "serviceID": "ACIN003S",
+    "orderNumber": "OTG",
+    "serviceQty": "1"
+  }
+]

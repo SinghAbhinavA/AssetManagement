@@ -1,0 +1,21 @@
+# Copy to GlobalData.properties and GlobalData.local.properties (optional overrides).
+# Local file is gitignored — use for secrets on your machine.
+
+browser=chrome
+
+db.url=jdbc:mysql://HOST:3306
+db.user=your_db_user
+db.pass=your_db_password
+
+login.maker.username=maker_user
+login.maker.password=maker_password
+login.checker.username=checker_user
+login.checker.password=checker_password
+
+# chromedriver.path=/absolute/path/to/chromedriver
+chromedriver.fallback.path=/path/to/chromedriver
+
+# jnlp.path=/path/to/login.jnlp
+
+# Folder containing Later.png, Run.png, BrowserTop.png, etc.
+# sikuli.images.dir=/path/to/JNLP.sikuli
